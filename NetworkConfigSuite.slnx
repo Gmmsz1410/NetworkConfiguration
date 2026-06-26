@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="NetworkConfigService/NetworkConfigService.csproj" />
+  <Project Path="NetworkConfigShared/NetworkConfigShared.csproj" />
+  <Project Path="NetworkConfigUI/NetworkConfigUI.csproj" />
+</Solution>
